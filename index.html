@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LankaExamPro by Saja | Sri Lankan Exam Paper Editor</title><meta name="description" content="Create and customise Sri Lankan MCQ exam papers in English, Tamil and Sinhala."><link rel="canonical" href="https://lankaexampro-by-saja.pages.dev/"><style>html,body{margin:0;min-height:100%;background:#0b1220}*{box-sizing:border-box}/* LankaExamPro app-style MCQ template home screen */
+#lxp-home{position:fixed;inset:0;z-index:30000;display:flex;flex-direction:column;overflow:auto;background:radial-gradient(ellipse at 50% 18%,#24364b 0,#111c2b 48%,#0b1220 100%);color:#f8fafc;font-family:Arial,sans-serif;padding:calc(22px + env(safe-area-inset-top)) 20px calc(20px + env(safe-area-inset-bottom));box-sizing:border-box}
+#lxp-home[hidden]{display:none!important}
+.lxp-home-top{width:min(100%,760px);margin:0 auto;display:flex;align-items:center;gap:12px}
+.lxp-mark{width:43px;height:43px;border-radius:13px;background:linear-gradient(145deg,#f6d36c,#d49a26);display:grid;place-items:center;color:#172234;font-size:22px;font-weight:900;box-shadow:0 5px 18px #0005}.lxp-mark span{font-size:15px;margin-left:1px}.lxp-mark-image{display:block;object-fit:cover;border:1px solid #d6a62f}
+.lxp-brand{display:flex;flex-direction:column;gap:3px}.lxp-brand strong{font-size:18px;letter-spacing:.2px}.lxp-brand small{font-size:9px;letter-spacing:2px;color:#aebdce}
+.lxp-home-main{width:min(100%,560px);margin:auto; padding:48px 0 26px}
+.lxp-home-kicker{font-size:10px;font-weight:700;letter-spacing:3px;color:#e7bd55;margin-bottom:13px}
+.lxp-home-main h1{font-size:clamp(38px,10vw,60px);line-height:1.05;letter-spacing:-2px;margin:0;color:#fff}.lxp-home-main h1 span{color:#f0c75e}
+.lxp-home-desc{max-width:390px;color:#c1ccda;font-size:15px;line-height:1.65;margin:17px 0 28px}
+.lxp-template-card{display:flex;align-items:center;gap:13px;padding:16px 15px;border:1px solid #ffffff25;border-radius:15px;background:#ffffff0d;box-shadow:0 12px 30px #0002}
+.lxp-card-icon{width:43px;height:43px;display:grid;place-items:center;border-radius:11px;background:#f0c75e;color:#182334;font-size:25px}
+.lxp-card-copy{display:flex;flex:1;min-width:0;flex-direction:column;gap:5px}.lxp-card-copy b{font-size:15px}.lxp-card-copy small{font-size:11px;color:#b9c6d5;line-height:1.4}
+.lxp-card-badge{flex:none;font:inherit;font-size:9px;font-weight:800;letter-spacing:.5px;color:#f0c75e;background:transparent;border:1px solid #f0c75e80;width:44px;height:44px;padding:0;border-radius:50%;cursor:pointer;touch-action:manipulation}.lxp-card-badge:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+.lxp-home-foot{text-align:center;margin-top:38px;color:#8595a9;font-size:10px;letter-spacing:.2px}.lxp-home-foot i{font-style:normal;color:#e7bd55;padding:0 5px}
+@media(min-width:700px){#lxp-home{padding-left:40px;padding-right:40px}.lxp-home-main{padding-top:65px}}
+@media print{#lxp-home,#lxp-home-btn{display:none!important}}
+</style><style id="lxp-support-css">
+#lxp-support{position:fixed;top:calc(10px + env(safe-area-inset-top));right:calc(12px + env(safe-area-inset-right));z-index:31000;font-family:Arial,sans-serif;color:#18334e}
+#lxp-support-toggle{display:grid;place-items:center;width:44px;height:44px;border:1px solid #ffffff55;border-radius:10px;background:#263b53;color:#fff;font-size:28px;line-height:1;cursor:pointer}
+#lxp-support-toggle:focus-visible,#lxp-support-menu a:focus-visible{outline:3px solid #efb53d;outline-offset:2px}
+#lxp-support-menu{position:absolute;top:50px;right:0;width:min(320px,calc(100vw - 28px));max-height:calc(100dvh - 70px);overflow:auto;background:#fff;color:#18334e;border-radius:14px;box-shadow:0 12px 36px #0006;padding:8px}
+#lxp-support-menu[hidden]{display:none!important}
+#lxp-support-menu .lxp-support-title{font-weight:700;padding:10px 12px;border-bottom:1px solid #e2e8ef}
+#lxp-support-menu a{display:block;text-decoration:none;color:#18334e;padding:10px 12px;border-radius:8px;font-weight:600;font-size:14px}
+#lxp-support-menu a:hover{background:#edf5fa}
+#lxp-support-menu small{display:block;font-weight:400;font-size:11px;color:#52657a;margin:4px 0 0 24px}
+#lxp-support-menu p{margin:8px 12px;color:#52657a;font-size:11px;line-height:1.4}
+@media print{#lxp-support{display:none!important}}
+</style></head><body><div id="lxp-home" role="dialog" aria-label="LankaExamPro home">
+  <div id="lxp-support"><button id="lxp-support-toggle" type="button" aria-label="Help and feedback" aria-expanded="false" aria-controls="lxp-support-menu">⋮</button><nav id="lxp-support-menu" aria-label="Help and feedback" hidden><div class="lxp-support-title">Help &amp; Feedback</div><a id="lxp-guide-view" href="https://drive.google.com/file/d/1IfwoKLyZhDpW9A4-xZG5nFhulPHUPZYo/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">📖 User Guide <small>How to use each control</small></a><a href="mailto:n.mohamedsaja@gmail.com?subject=LankaExamPro%20-%20Bug%20Report&amp;body=Describe%20the%20problem%3A%5Cn%5CnSteps%20to%20reproduce%3A%5Cn%5CnExpected%20result%3A%5Cn%5CnActual%20result%3A%5Cn%5CnDevice%20and%20browser%3A%5Cn%5CnPlease%20attach%20a%20screenshot%20if%20possible.">🐞 Report a Bug <small>Tell us what went wrong</small></a><a href="mailto:n.mohamedsaja@gmail.com?subject=LankaExamPro%20-%20Feature%20Request&amp;body=What%20would%20you%20like%20to%20add%20or%20improve%3F%5Cn%5CnWhy%20would%20it%20help%3F%5Cn%5CnExample%20%28optional%29%3A">💡 Request a Feature <small>Suggest an improvement</small></a><a href="mailto:n.mohamedsaja@gmail.com?subject=LankaExamPro%20-%20Feedback&amp;body=Your%20feedback%3A%5Cn%5CnWhat%20worked%20well%3F%5Cn%5CnWhat%20could%20be%20improved%3F">💬 General Feedback <small>Share your experience</small></a><a href="mailto:n.mohamedsaja@gmail.com?subject=LankaExamPro%20-%20Contact&amp;body=Your%20message%3A">✉ Contact Developer <small>n.mohamedsaja@gmail.com</small></a><p>Opens your email app. Messages are not sent automatically.</p></nav></div><div class="lxp-home-top"><img class="lxp-mark lxp-mark-image" src="logo.png" alt="LankaExamPro Sri Lanka and exam paper logo"><div class="lxp-brand"><strong>LankaExamPro by Saja</strong><small>EXAM PAPER DESIGN STUDIO</small></div></div>
+  <main class="lxp-home-main">
+    <div class="lxp-home-kicker">YOUR PAPER. YOUR FORMAT.</div>
+    <h1>MCQ <span>Template</span></h1>
+    <p class="lxp-home-desc">Create and customise multiple-choice question papers with a ready-to-edit template.</p>
+    <div class="lxp-template-card">
+      <div class="lxp-card-icon" aria-hidden="true"><svg viewBox="0 0 32 32" width="27" height="27" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="4" width="22" height="24" rx="4" stroke="currentColor" stroke-width="2"/><path d="M10 11l2 2 4-4M19 11h4M10 20l2 2 4-4M19 20h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="lxp-card-copy"><b>MCQ Template</b><small>Editable exam paper · English · தமிழ் · සිංහල</small></div>
+      <button id="lxp-open-template" class="lxp-card-badge" type="button" aria-label="Open MCQ Template">OPEN</button>
+    </div>
+    <div class="lxp-home-foot">LankaExamPro by Saja <i>•</i> Created by <b>Nafardeen Mohamed Saja</b></div>
+  </main>
+</div>
+<script>document.getElementById('lxp-open-template').addEventListener('click',()=>{location.href='editor.html'});</script><script id="lxp-support-js">
+(function(){
+ const root=document.getElementById('lxp-support'), toggle=document.getElementById('lxp-support-toggle'), menu=document.getElementById('lxp-support-menu');
+ if(!root||!toggle||!menu)return;
+ function close(){menu.hidden=true;toggle.setAttribute('aria-expanded','false')}
+ toggle.addEventListener('click',function(e){e.stopPropagation();const opening=menu.hidden;menu.hidden=!opening;toggle.setAttribute('aria-expanded',String(opening))});
+ document.addEventListener('click',function(e){if(!root.contains(e.target))close()});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close();toggle.focus()}});
+ menu.addEventListener('click',function(e){if(e.target.closest('a'))close()});
+
+})();
+</script></body></html>
